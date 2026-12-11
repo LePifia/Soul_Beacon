@@ -98,8 +98,8 @@ Material:
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
     - _Flow_Direction: 7.9
-    - _Foam_Amount: 1.49
-    - _Foam_Cutoff: 1.54
+    - _Foam_Amount: 0.99
+    - _Foam_Cutoff: 1.05
     - _Foam_Speed: 0.05
     - _GlossMapScale: 0
     - _Glossiness: 0
@@ -130,7 +130,7 @@ Material:
     - _Deep_Color: {r: 0.016019939, g: 0.030882878, b: 0.0754717, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Foam_Color: {r: 0.756942, g: 0.78304976, b: 0.8490566, a: 1}
-    - _Foam_Scale: {r: 14.59, g: 14.33, b: 0, a: 0}
+    - _Foam_Scale: {r: 20, g: 20, b: 0, a: 0}
     - _Refraction_XY_Scale: {r: 0.15, g: 0.11, b: 0, a: 0}
     - _Shallow_Color: {r: 0.1707013, g: 0.17772327, b: 0.26415092, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
