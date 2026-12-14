@@ -6,7 +6,10 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/JocsanWork/Scenes/MainMenu.unity
+    guid: 1ad86351c4f3d7b4a8a3614fdc341b0a
+  - enabled: 1
+    path: Assets/JocsanWork/Scenes/MainGame.unity
+    guid: a0c7290713a98fb45ae2b6a7884296a0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
