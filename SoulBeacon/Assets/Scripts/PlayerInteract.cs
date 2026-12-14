@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerInteract : MonoBehaviour
 {
-    public PlayerSelect playerSelect;
+    public PlayerSelect CabezaFaro;
     public GameObject destelloLight;
 
     void Update()

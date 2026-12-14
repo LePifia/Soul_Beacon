@@ -4,7 +4,7 @@ public class PlayerLook : MonoBehaviour
 {
     public LayerMask groundLayer;
     public Transform cameraRig;
-    public float moveCameraSpeed = 5f;
+    public float CameraSpeed = 5f;
 
     void Update()
     {
@@ -19,7 +19,7 @@ public class PlayerLook : MonoBehaviour
         {
             float x = Input.GetAxis("Horizontal");
             float z = Input.GetAxis("Vertical");
-            cameraRig.Translate(new Vector3(x, 0, z) * moveCameraSpeed * Time.deltaTime, Space.World);
+            cameraRig.Translate(new Vector3(x, 0, z) * CameraSpeed * Time.deltaTime, Space.World);
         }
     }
 }

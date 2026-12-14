@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerSelect : MonoBehaviour
 {
-    public GameObject almaSeleccionada;
+    public GameObject fantasma;
     public LayerMask groundLayer;
     public float radioDeLuz = 3f;
 
@@ -18,12 +18,12 @@ public class PlayerSelect : MonoBehaviour
             {
                 if (col.CompareTag("Ghost"))
                 {
-                    almaSeleccionada = col.gameObject;
+                    fantasma = col.gameObject;
                     return;
                 }
             }
         }
 
-        almaSeleccionada = null;
+        fantasma = null;
     }
 }

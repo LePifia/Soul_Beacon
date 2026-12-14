@@ -133,7 +133,7 @@ GameObject:
   - component: {fileID: 79489447}
   m_Layer: 0
   m_Name: Rebirth_Island
-  m_TagString: Untagged
+  m_TagString: Island
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -153,7 +153,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -243,6 +243,7 @@ GameObject:
   - component: {fileID: 193155484}
   - component: {fileID: 193155486}
   - component: {fileID: 193155487}
+  - component: {fileID: 193155488}
   m_Layer: 0
   m_Name: CabezaFaro
   m_TagString: Untagged
@@ -266,7 +267,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   cameraRig: {fileID: 524603288}
-  moveCameraSpeed: 5
+  CameraSpeed: 5
 --- !u!4 &193155485
 Transform:
   m_ObjectHideFlags: 0
@@ -296,7 +297,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ce99eb6d3856104490cd5b7d5cf4870, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSelect
-  almaSeleccionada: {fileID: 0}
+  fantasma: {fileID: 0}
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -313,8 +314,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f618253678e42cf4d975336d6df536a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteract
-  playerSelect: {fileID: 193155486}
+  CabezaFaro: {fileID: 193155486}
   destelloLight: {fileID: 1170524411}
+--- !u!114 &193155488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 193155483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd4deec6aed5f6145a9b56230a07fc41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChoiseGhost
+  CabezaFaro: {fileID: 193155486}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  speed: 4
+  fantasmaElegido: {fileID: 0}
 --- !u!1 &499937612
 GameObject:
   m_ObjectHideFlags: 0
@@ -498,7 +517,7 @@ GameObject:
   - component: {fileID: 667330623}
   m_Layer: 0
   m_Name: Chill_Island
-  m_TagString: Untagged
+  m_TagString: Island
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -518,7 +537,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -608,6 +627,7 @@ GameObject:
   - component: {fileID: 1083818533}
   - component: {fileID: 1083818532}
   - component: {fileID: 1083818531}
+  - component: {fileID: 1083818535}
   m_Layer: 0
   m_Name: Fantasma
   m_TagString: Ghost
@@ -710,6 +730,33 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &1083818535
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1083818530}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &1170524411
 GameObject:
   m_ObjectHideFlags: 0
@@ -784,7 +831,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2000
-  m_Range: 100
+  m_Range: 300
   m_SpotAngle: 41.93333
   m_InnerSpotAngle: 41.93333
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -1024,7 +1071,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 100
-  m_Range: 200
+  m_Range: 300
   m_SpotAngle: 41.933334
   m_InnerSpotAngle: 41.933334
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -1091,7 +1138,7 @@ GameObject:
   - component: {fileID: 1785561789}
   m_Layer: 0
   m_Name: The_Abyss
-  m_TagString: Untagged
+  m_TagString: Island
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1111,7 +1158,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
