@@ -8,6 +8,7 @@ public class PlayerLook : MonoBehaviour
 
     void Update()
     {
+        // MOVIMIENTO DE LA LUZ DEL FARO
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
         
         if (Physics.Raycast(ray, out RaycastHit hit, 500f, groundLayer))
@@ -15,6 +16,7 @@ public class PlayerLook : MonoBehaviour
             transform.LookAt(hit.point);
         }
 
+        // MOVIMIENTO DE LA CAMARA (faltaria ponerle limites para que no sobresalga del area de juego)
         if (cameraRig != null)
         {
             float x = Input.GetAxis("Horizontal");

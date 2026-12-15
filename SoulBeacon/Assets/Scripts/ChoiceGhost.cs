@@ -20,11 +20,7 @@ public class ChoiceGhost : MonoBehaviour
             if (Physics.Raycast(ray, out RaycastHit hit, 500f, groundLayer))
             {
                 Vector3 destino = new Vector3(hit.point.x, fantasmaElegido.transform.position.y, hit.point.z);
-                fantasmaElegido.transform.position = Vector3.MoveTowards(
-                    fantasmaElegido.transform.position,
-                    destino,
-                    speed * Time.deltaTime
-                );
+                fantasmaElegido.transform.position = Vector3.MoveTowards(fantasmaElegido.transform.position, destino, speed * Time.deltaTime);
             }
         }
     }
