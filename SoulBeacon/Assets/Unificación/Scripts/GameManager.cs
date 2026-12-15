@@ -6,11 +6,10 @@ using TMPro;
 
 public class GameManager : MonoBehaviour
 {
+    public float numeroPrueba;
     public static GameManager instance;
     public GameState CurrentState { get; private set; }
 
-    public TextMeshProUGUI numerosRandomtext;
-    float numeros;
     [Header("Game UI")]
     [SerializeField] private GameObject pausePanel;
 
@@ -30,14 +29,12 @@ public class GameManager : MonoBehaviour
 
     private void Update()
     {
-        //Esto solo es para comprobar que funciona lo el tiempo cuando pausamos
-        numeros += 1f * Time.deltaTime;
-        numerosRandomtext.text = numeros.ToString();
-        
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             PauseGame();
         }
+        numeroPrueba += 1 * Time.deltaTime;
+        Debug.Log(numeroPrueba);
     }
 
 
@@ -92,6 +89,4 @@ public class GameManager : MonoBehaviour
     {
         SceneManager.LoadScene("MainMenu");
     }
-
-
 }
