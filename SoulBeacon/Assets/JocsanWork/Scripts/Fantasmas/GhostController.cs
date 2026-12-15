@@ -67,6 +67,19 @@ public class GhostController : MonoBehaviour
 
     }
 
+
+    private void OnDrawGizmos()
+    {
+
+        Gizmos.color = Color.blue;
+        Gizmos.DrawWireSphere(ghostTarget.position, minMovementRadio);
+
+        Gizmos.color = Color.pink;
+        Gizmos.DrawWireSphere(ghostTarget.position, maxMovementRadio);
+    }
+
+
+
     //public void Movement()
     //{
     //    if (!isMoving) return;

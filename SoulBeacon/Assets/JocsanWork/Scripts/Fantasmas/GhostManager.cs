@@ -57,4 +57,15 @@ public class GhostManager : MonoBehaviour
     }
 
 
+    private void OnDrawGizmos()
+    {
+
+        Gizmos.color = Color.green;
+        Gizmos.DrawWireSphere(ghostTarget.position, minSpawnRadio);
+
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(ghostTarget.position, maxSpawnRadio);
+    }
+
+
 }

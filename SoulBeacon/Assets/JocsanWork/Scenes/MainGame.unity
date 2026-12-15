@@ -776,7 +776,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -311}
+  m_AnchoredPosition: {x: 0, y: -463.8}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &406019678
@@ -1805,7 +1805,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   ghostPrefab: {fileID: 272909488865833679, guid: 22512a31eb754344f979f6bd716a5e83, type: 3}
   ghostController: {fileID: 0}
-  minSpawnRadio: 8
+  minSpawnRadio: 12
   maxSpawnRadio: 20
   ghostTarget: {fileID: 1026308928}
 --- !u!4 &1139335779
@@ -2788,9 +2788,9 @@ SceneRoots:
   - {fileID: 792081307}
   - {fileID: 2059389888}
   - {fileID: 88376194}
+  - {fileID: 1139335779}
   - {fileID: 34363632}
   - {fileID: 170837749}
   - {fileID: 1026308928}
   - {fileID: 1372988131}
   - {fileID: 1780312853}
-  - {fileID: 1139335779}
